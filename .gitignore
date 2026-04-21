@@ -1,0 +1,85 @@
+# --- Unity Folders to Ignore ---
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# --- IDE (Visual Studio / VS Code) Files ---
+.vs/
+.vscode/
+.gradle/
+ExportedObj/
+.directory
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svclog
+*.pdb
+*.opendb
+*.IDB
+*.VC.db
+
+# --- Unity Generated Meta Files ---
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# --- OS Specific Files ---
+.DS_Store
+Thumbs.db
+
+# --- Build Artifacts ---
+*.apk
+*.unitypackage# --- Unity Folders to Ignore ---
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# --- IDE (Visual Studio / VS Code) Files ---
+.vs/
+.vscode/
+.gradle/
+ExportedObj/
+.directory
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svclog
+*.pdb
+*.opendb
+*.IDB
+*.VC.db
+
+# --- Unity Generated Meta Files ---
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# --- OS Specific Files ---
+.DS_Store
+Thumbs.db
+
+# --- Build Artifacts ---
+*.apk
+*.unitypackage
